@@ -4,7 +4,12 @@
 
 📫 [vitorvazschultz@gmail.com](mailto:vitorvazschultz@gmail.com) · 💼 [linkedin.com/in/vitor-vaz-schultz](https://linkedin.com/in/vitor-vaz-schultz) · 🗣️ English C1, Portuguese (native)
 
-I have been building **production ML systems since 2021**, most recently **GenAI in production** (RAG, multi-agent systems, LLMOps) on GCP, AWS and Azure. I come from **quantum information research**: my M.Sc. dissertation simulated quantum channels with variational quantum state preparation, using Qiskit, PennyLane and PyTorch.
+I am a physicist who became a machine learning engineer. I have been building **production ML systems since 2021**, and today I work mostly on **GenAI in production**: RAG, multi-agent systems and LLMOps on GCP, AWS and Azure.
+
+- **Physics and quantum information (2015–2023).** B.Sc. and M.Sc. in Physics at UFSM. My M.Sc. dissertation simulated quantum channels with variational quantum state preparation, using Qiskit, PennyLane and PyTorch.
+- **Computer vision (2021–2022).** I started in industry during the M.Sc., building computer vision pipelines for Industry 4.0 with PyTorch and OpenCV, then training YOLOv5 models to detect fields in ID documents.
+- **Data science and MLOps (2022–2025).** Churn and forecasting models on AWS (SageMaker), then PySpark and Kedro pipelines on Databricks and Azure, where I refactored and productionized 7 legacy models with CI/CD.
+- **GenAI in production (2025–now).** A RAG chatbot serving around 150 concurrent users on Azure, MLOps templates and Databricks migrations on GCP, a contract lifecycle platform with agentic RAG microservices, and now multi-agent document processing and source-grounded RAG for environmental licensing.
 
 ---
 
