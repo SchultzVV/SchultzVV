@@ -6,8 +6,6 @@
 
 I have been building **production ML systems since 2021**, most recently **GenAI in production** (RAG, multi-agent systems, LLMOps) on GCP, AWS and Azure. I come from **quantum information research**: my M.Sc. dissertation simulated quantum channels with variational quantum state preparation, using Qiskit, PennyLane and PyTorch.
 
-I am especially interested in **hybrid quantum-classical machine learning** and variational quantum algorithms.
-
 ---
 
 ## 🧭 What I do
