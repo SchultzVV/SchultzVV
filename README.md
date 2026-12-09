@@ -25,14 +25,32 @@ I am a physicist who became a machine learning engineer. I have been building **
 
 ## 💼 Experience
 
-| Period | Role |
-|---|---|
-| 2026 – now | **Senior Machine Learning Engineer**, CWI Software. Multi-agent document processing and source-grounded RAG for environmental licensing, on GCP Cloud Run |
-| 2026 | **Artificial Intelligence Specialist**, ABC Technology/Find4You (client: TOTVS). Contract lifecycle platform, agentic RAG microservices |
-| 2025 – 2026 | **Senior Solutions Consultant**, Capgemini (client: Vivo). MLOps on GCP and Databricks |
-| 2025 | **ML Engineer & Developer**, GATEWARE (client: MBRF). Production RAG chatbot serving around 150 concurrent users on Azure |
-| 2022 – 2025 | **Machine Learning Engineer**, IoT Analytics (client: Ipiranga). PySpark pipelines, forecasting, YOLOv5 document detection |
-| 2021 – 2022 | **Computer Vision and ML Engineer**, GETTER. Computer vision pipelines with PyTorch and OpenCV |
+<table>
+<tr>
+<td width="80" align="center"><img src="assets/logos/cwi.png" width="56" alt="CWI Software"></td>
+<td><b>CWI Software</b><br><sub>Senior Machine Learning Engineer · Mar 2026 – present</sub><br><b>Multi-agent systems, source-grounded RAG, Docker, GCP Cloud Run.</b><br>Automated document processing and rule validation for state environmental licensing, plus an auditable retrieval pipeline over environmental law that became the platform's main search engine.</td>
+</tr>
+<tr>
+<td width="80" align="center"><img src="assets/logos/totvs.png" width="56" alt="TOTVS"></td>
+<td><b>ABC Technology/Find4You — TOTVS</b><br><sub>Artificial Intelligence Specialist · Jun 2026 – Oct 2026</sub><br><b>Agentic RAG, FastAPI, Docker, MCP, Gemini.</b><br>Contract lifecycle management platform: business-rule validation API, deterministic contract generation with LLM reasoning, and an agentic RAG microservice for procurement workflows.</td>
+</tr>
+<tr>
+<td width="80" align="center"><img src="assets/logos/capgemini.png" width="56" alt="Capgemini"></td>
+<td><b>Capgemini — Vivo</b><br><sub>Senior Solutions Consultant (Level III) · Jul 2025 – Mar 2026</sub><br><b>MLOps, GCP Cloud Run, PySpark, Databricks Asset Bundles.</b><br>Standardized API templates, migration of legacy models to distributed environments, and benchmarks for observability, telemetry and continuous training.</td>
+</tr>
+<tr>
+<td width="80" align="center"><img src="assets/logos/gateware.png" width="56" alt="GATEWARE"></td>
+<td><b>GATEWARE — MBRF</b><br><sub>ML Engineer &amp; Developer · May 2025 – Dec 2025</sub><br><b>RAG, LangChain, LangGraph, Agno, FastAPI, Redis, MongoDB, Azure.</b><br>Production RAG chatbot serving around 150 concurrent users, built as a modular containerized stack.</td>
+</tr>
+<tr>
+<td width="80" align="center"><img src="assets/logos/iot-analytics.png" width="56" alt="IoT Analytics"></td>
+<td><b>IoT Analytics — Ipiranga</b><br><sub>Machine Learning Engineer · Feb 2022 – Jun 2023, Nov 2023 – May 2025</sub><br><b>PySpark, Databricks, Kedro, Azure, CI/CD, AWS SageMaker, YOLOv5.</b><br>Refactored and productionized 7 legacy models, built churn and forecasting models with inference endpoints, and trained document field detection models.</td>
+</tr>
+<tr>
+<td width="80" align="center"><img src="assets/logos/getter.png" width="56" alt="GETTER"></td>
+<td><b>GETTER — Amplified Industry</b><br><sub>Computer Vision and Machine Learning Engineer · Oct 2021 – Feb 2022</sub><br><b>PyTorch, OpenCV.</b><br>Computer vision algorithms and pipelines for Industry 4.0.</td>
+</tr>
+</table>
 
 ## 🎓 Education
 
