@@ -35,15 +35,15 @@ I am a physicist who became a machine learning engineer. I have been building **
 <td><b>ABC Technology/Find4You — TOTVS</b><br><sub>Artificial Intelligence Specialist · Jun 2026 – Oct 2026</sub><br><b>Agentic RAG, FastAPI, Docker, MCP, Gemini.</b><br>Contract lifecycle management platform: business-rule validation API, deterministic contract generation with LLM reasoning, and an agentic RAG microservice for procurement workflows.</td>
 </tr>
 <tr>
-<td width="80" align="center"><img src="assets/logos/capgemini.png" width="56" alt="Capgemini"></td>
+<td width="80" align="center"><img src="assets/logos/vivo.png" width="56" alt="Vivo"></td>
 <td><b>Capgemini — Vivo</b><br><sub>Senior Solutions Consultant (Level III) · Jul 2025 – Mar 2026</sub><br><b>MLOps, GCP Cloud Run, PySpark, Databricks Asset Bundles.</b><br>Standardized API templates, migration of legacy models to distributed environments, and benchmarks for observability, telemetry and continuous training.</td>
 </tr>
 <tr>
-<td width="80" align="center"><img src="assets/logos/gateware.png" width="56" alt="GATEWARE"></td>
+<td width="80" align="center"><img src="assets/logos/mbrf.png" width="56" alt="MBRF"></td>
 <td><b>GATEWARE — MBRF</b><br><sub>ML Engineer &amp; Developer · May 2025 – Dec 2025</sub><br><b>RAG, LangChain, LangGraph, Agno, FastAPI, Redis, MongoDB, Azure.</b><br>Production RAG chatbot serving around 150 concurrent users, built as a modular containerized stack.</td>
 </tr>
 <tr>
-<td width="80" align="center"><img src="assets/logos/iot-analytics.png" width="56" alt="IoT Analytics"></td>
+<td width="80" align="center"><img src="assets/logos/ipiranga.png" width="56" alt="Ipiranga"></td>
 <td><b>IoT Analytics — Ipiranga</b><br><sub>Machine Learning Engineer · Feb 2022 – Jun 2023, Nov 2023 – May 2025</sub><br><b>PySpark, Databricks, Kedro, Azure, CI/CD, AWS SageMaker, YOLOv5.</b><br>Refactored and productionized 7 legacy models, built churn and forecasting models with inference endpoints, and trained document field detection models.</td>
 </tr>
 <tr>
