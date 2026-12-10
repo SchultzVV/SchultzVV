@@ -27,8 +27,8 @@ I am a physicist who became a machine learning engineer. I have been building **
 
 <table>
 <tr>
-<td width="80" align="center"><img src="assets/logos/cwi.png" width="56" alt="CWI Software"></td>
-<td><b>CWI Software</b><br><sub>Senior Machine Learning Engineer · Mar 2026 – present</sub><br><b>Multi-agent systems, source-grounded RAG, Docker, GCP Cloud Run.</b><br>Automated document processing and rule validation for state environmental licensing, plus an auditable retrieval pipeline over environmental law that became the platform's main search engine.</td>
+<td width="80" align="center"><img src="assets/logos/xertica.png" width="56" alt="Xertica"></td>
+<td><b>CWI Software — Xertica</b><br><sub>Senior Machine Learning Engineer · Mar 2026 – present</sub><br><b>Multi-agent systems, source-grounded RAG, Docker, GCP Cloud Run.</b><br>Automated document processing and rule validation for state environmental licensing, plus an auditable retrieval pipeline over environmental law that became the platform's main search engine.</td>
 </tr>
 <tr>
 <td width="80" align="center"><img src="assets/logos/totvs.png" width="56" alt="TOTVS"></td>
